@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personnages - Dragon Ball Xenoverse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Dragon Ball Xenoverse</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#le-jeu">Le Jeu</a></li>
+                <li><a href="personnages.html">Personnages</a></li>
+            </ul>
+        </nav>
+        <button id="dark-mode-toggle">☀️ Mode Clair</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Les Personnages</h1>
+                <p>Découvrez ce que vous pouvez faire dans Dragon Ball Xenoverse.</p>
+            </div>
+        </section>
+        <section class="features-section">
+            <div class="cards-container">
+                <div class="card">
+                    <h3>Création de personnage</h3>
+                    <p>Créez votre propre avatar. Choisissez parmi 5 races : Saiyan, Namek, Terrien, Majin et Frieza.</p>
+                </div>
+                <div class="card">
+                    <h3>Transformations</h3>
+                    <p>Débloquez des transformations comme le Super Saiyan, ou la forme Golden Frieza.</p>
+                </div>
+                <div class="card">
+                    <h3>Maîtres et Techniques</h3>
+                    <p>Devenez l'élève de Goku, Vegeta ou Piccolo. Apprenez leurs attaques signatures.</p>
+                </div>
+                <div class="card">
+                    <h3>Quêtes Parallèles</h3>
+                    <p>Revivez les moments cultes de l'anime ou créez vos propres scénarios.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Tabs -->
+        <section class="features-section">
+            <h2>Découvrir le jeu</h2>
+            <div class="tabs-buttons">
+                <button id="btn-tab1" class="tab-btn active">Création</button>
+                <button id="btn-tab2" class="tab-btn">Transformations</button>
+                <button id="btn-tab3" class="tab-btn">Maîtres</button>
+            </div>
+
+            <div id="tab1" class="tab-content active">
+                <h3>Création de personnage</h3>
+                <p>Créez votre propre avatar. Choisissez parmi 5 races : Saiyan, Namek, Terrien, Majin et Frieza.</p>
+            </div>
+            <div id="tab2" class="tab-content">
+                <h3>Transformations</h3>
+                <p>Débloquez des transformations comme le Super Saiyan, ou la forme Golden Frieza.</p>
+            </div>
+            <div id="tab3" class="tab-content">
+                <h3>Maîtres et Techniques</h3>
+                <p>Devenez l'élève de Goku, Vegeta ou Piccolo. Apprenez leurs attaques signatures.</p>
+            </div>
+        </section>
+
+        <!-- Section Formulaire -->
+        <section class="features-section">
+            <h2>Créer votre personnage</h2>
+            <form id="form-perso" class="form-perso">
+                <label>Nom : <input type="text" id="nom-perso" required></label>
+                <label>Race : 
+                    <select id="race-perso">
+                        <option value="Saiyan">Saiyan</option>
+                        <option value="Namek">Namek</option>
+                        <option value="Terrien">Terrien</option>
+                        <option value="Majin">Majin</option>
+                        <option value="Frieza">Frieza</option>
+                    </select>
+                </label>
+                <label>Niveau : <input type="number" id="niveau-perso" min="1" max="100" value="1"></label>
+                <button type="submit" class="btn">Créer le personnage</button>
+            </form>
+            <div id="resultat-perso" class="resultat-perso"></div>
+        </section>
+
+        <!-- Section Simulateur de Combat -->
+        <section class="features-section">
+            <h2>Arène de Combat</h2>
+            <div class="combat-container">
+                <div class="combattants">
+                    <div class="combattant">
+                        <img src="dbz.png" alt="Goku" class="img-combattant">
+                        <h3>Goku</h3>
+                        <p>PV : <span id="pv-goku">100</span></p>
+                    </div>
+                    <div class="combattant">
+                        <img src="vegeta.png" alt="Vegeta" class="img-combattant">
+                        <h3>Vegeta</h3>
+                        <p>PV : <span id="pv-vegeta">100</span></p>
+                    </div>
+                </div>
+                <button id="btn-combat" class="btn">Lancer le combat !</button>
+                <div id="journal-combat" class="journal-combat"></div>
+            </div>
+        </section>
+
+        <!-- Section vidéo -->
+        <section class="features-section">
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/H7MKHJV0JfA" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Références : Bandai Namco, Dimps, Toei Animation.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
